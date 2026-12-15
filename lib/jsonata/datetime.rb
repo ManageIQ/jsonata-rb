@@ -1547,7 +1547,7 @@ module Jsonata
       # should only be zero or one date type and zero or one time type
 
       date_comps = if date_b
-                     'YD'
+                     'Yd'
                    elsif date_c
                      'XxwF'
                    elsif date_d
